@@ -118,6 +118,15 @@ ul.feat li{
   box-shadow:0 1px 6px var(--shadow);
 }
 ul.feat li b{display:block; margin-bottom:3px}
+ul.feat li b a{color:inherit; text-decoration:none}
+ul.feat li b a:hover{color:var(--accent)}
+.mode ul{margin:0; padding-left:18px; color:var(--muted); font-size:13.5px}
+.mode ul li{margin-bottom:5px}
+.mode ul li:last-child{margin-bottom:0}
+.mode .muted{color:var(--muted); font-size:12.5px}
+.probtns{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 8px}
+.probtns .btn{padding:9px 15px; font-size:13.5px}
+h3.sec[id]{scroll-margin-top:16px}
 ul.feat li span{color:var(--muted); font-size:13px}
 
 footer{
@@ -199,13 +208,41 @@ footer li{margin-bottom:4px}
 <ul class="feat">
   <li><b>Напоминания о настойках</b><span>Введите название и число дней — приложение пришлёт уведомление о готовности. Таймеры переживают перезагрузку устройства.</span></li>
   <li><b>Тосты</b><span>Более 2100 тостов, включая коллекцию 18+, на любой повод — в приоритете смешные. Случайный тост без повторов за сеанс, кнопка «следующий тост» и «поделиться» с текстом.</span></li>
-  <li><b>Pro-версия</b><span>Без рекламы, безлимитные напоминания и пять дополнительных калькуляторов: брага, вино, рефрактометр, ликёры, распределение перегона. 300 ₽ разово, навсегда; первые 7 дней — бесплатно.</span></li>
+  <li><b><a href="#pro">Pro-версия →</a></b><span>Без рекламы, безлимитные напоминания и пять дополнительных калькуляторов: брага, вино, рефрактометр, ликёры, распределение перегона. 300 ₽ разово, навсегда; первые 7 дней — бесплатно.</span></li>
   <li><b>Универсальные единицы</b><span>Крепость в процентах, градусах, ppm и массовых процентах. Объём в мл, л, мкл и каплях.</span></li>
   <li><b>История расчётов</b><span>Последние вычисления сохраняются и открываются в один тап.</span></li>
   <li><b>Проверка ввода</b><span>Подсказка по каждому полю и сообщение об ошибке прямо в форме.</span></li>
   <li><b>Три языка</b><span>Интерфейс на русском, английском и белорусском.</span></li>
   <li><b>Без регистрации</b><span>Ни аккаунта, ни облака, ни сбора статистики. Всё хранится на телефоне.</span></li>
 </ul>
+
+<h3 class="sec" id="pro">⭐ Pro-версия</h3>
+<div class="grid">
+  <div class="mode" style="--c:#FFB74D">
+    <h4>Что даёт Pro</h4>
+    <ul>
+      <li>Ни одного баннера — рекламный блок не загружается совсем.</li>
+      <li>Напоминания о настойках без ограничений (в бесплатной версии — до 3).</li>
+      <li>Пять дополнительных калькуляторов: брага, вино, рефрактометр, ликёры,
+          распределение перегона на партии.</li>
+      <li>Пробный период 7 дней по кнопке — без карты и без подписки.</li>
+      <li>Ключ привязывается к устройству и проверяется офлайн, интернет нужен
+          только для первой активации.</li>
+    </ul>
+  </div>
+  <div class="mode" style="--c:#81C784">
+    <h4>300 ₽ пожизненно</h4>
+    <p>Ключ выдаётся отдельно у разработчика. Напишите в Telegram, WhatsApp или на почту —
+      отправлю ключ и помогу с активацией.</p>
+    <p class="probtns">
+      <a class="btn btn-primary" href="https://t.me/+79996558982" rel="noopener">Telegram</a>
+      <a class="btn btn-secondary" href="https://wa.me/79996558982?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20AlkoCalk%20Pro." rel="noopener">WhatsApp</a>
+      <a class="btn btn-secondary" href="mailto:takomak2012@yandex.ru?subject=AlkoCalk%20Pro">Почта</a>
+    </p>
+    <p class="muted">Один ключ — одно устройство. При смене телефона напишите в поддержку,
+      ключ можно перенести. Базовые расчёты остаются бесплатными навсегда.</p>
+  </div>
+</div>
 
 <footer>
   <div class="fgrid">
